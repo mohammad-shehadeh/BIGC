@@ -1,12 +1,12 @@
 /* ==========================================================================
-   UNIPRO E-COMMERCE OFFICIAL THEME - FINAL VERSION
+   BIGC E-COMMERCE OFFICIAL THEME - FINAL VERSION
    ========================================================================== */
 
 /* ===== RESET & ROOT VARIABLES ===== */
 :root {
-  --primary: #111111;
-  --primary-dark: #000000;
-  --primary-light: #E30613;
+  --primary: #4B5563;        /* رمادي سكني بدل الأسود */
+  --primary-dark: #374151;   /* سكني داكن بدل الأسود الداكن */
+  --primary-light: #F97316;  /* برتقالي بدل الأحمر */
   --accent: #FFC72C;
   --white: #FFFFFF;
   --off-white: #F9FAFB;
@@ -21,7 +21,7 @@
   --shadow-sm: 0 2px 5px rgba(0, 0, 0, 0.05);
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
   --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.12);
-  --shadow-primary: 0 8px 20px rgba(0, 0, 0, 0.25);
+  --shadow-primary: 0 8px 20px rgba(75, 85, 99, 0.25);
   
   --radius-sm: 8px;
   --radius-md: 14px;
@@ -122,7 +122,7 @@ header.scrolled {
 .cart-button:hover {
   background: var(--primary-light);
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(227, 6, 19, 0.4);
+  box-shadow: 0 6px 20px rgba(249, 115, 22, 0.4);
 }
 
 .cart-button i {
@@ -374,7 +374,7 @@ header.scrolled {
 .product-card:hover {
   transform: translateY(-6px);
   box-shadow: var(--shadow-lg);
-  border-color: rgba(227, 6, 19, 0.2);
+  border-color: rgba(249, 115, 22, 0.2);
 }
 
 .discount-label {
@@ -555,7 +555,7 @@ header.scrolled {
 .details-btn:hover {
   background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-light) 100%);
   transform: translateY(-3px);
-  box-shadow: 0 10px 25px rgba(227, 6, 19, 0.4);
+  box-shadow: 0 10px 25px rgba(249, 115, 22, 0.4);
   animation: none;
 }
 
@@ -580,10 +580,10 @@ header.scrolled {
 
 @keyframes pulseButton {
   0%, 100% {
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 8px 20px rgba(75, 85, 99, 0.25);
   }
   50% {
-    box-shadow: 0 8px 30px rgba(227, 6, 19, 0.45);
+    box-shadow: 0 8px 30px rgba(249, 115, 22, 0.45);
   }
 }
 
@@ -592,8 +592,8 @@ header.scrolled {
     background: var(--white);
   }
   50% {
-    background: #FDEAEB;
-    box-shadow: 0 0 20px rgba(227, 6, 19, 0.2);
+    background: #FFF1E6;
+    box-shadow: 0 0 20px rgba(249, 115, 22, 0.2);
   }
 }
 
@@ -904,7 +904,7 @@ header.scrolled {
 
 .remove-item:hover {
   color: var(--primary-light);
-  background: #FDEAEB;
+  background: #FFF1E6;
   transform: scale(1.1);
 }
 
